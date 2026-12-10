@@ -4,28 +4,38 @@ A role-based web platform for learning Python fundamentals. Students work throug
 
 ## Screenshots
 
-**Home and syllabus**
-
-![Home page](docs/screenshots/home.png)
-![Syllabus](docs/screenshots/syllabus.png)
-
-**Student dashboard**
-
-![Student dashboard](docs/screenshots/student-dashboard.png)
-
-**Instructor dashboard**
-
-![Instructor dashboard](docs/screenshots/instructor-dashboard.png)
-
-**Login and registration**
-
-![Login](docs/screenshots/login.png)
-![Register](docs/screenshots/register.png)
-
-**About page and dark mode**
-
-![About](docs/screenshots/about.png)
-![Home in dark mode](docs/screenshots/home-dark.png)
+<p align="center">
+  <img src="docs/screenshots/home.png" width="600"><br>
+  <em>Home page</em>
+</p>
+<p align="center">
+  <img src="docs/screenshots/syllabus.png" width="600"><br>
+  <em>Syllabus, with lessons and quiz counts</em>
+</p>
+<p align="center">
+  <img src="docs/screenshots/student-dashboard.png" width="600"><br>
+  <em>Student dashboard, showing progress, XP, badges and the leaderboard</em>
+</p>
+<p align="center">
+  <img src="docs/screenshots/home-dark.png" width="600"><br>
+  <em>Dark mode</em>
+</p>
+<p align="center">
+  <img src="docs/screenshots/instructor-dashboard.png" width="600"><br>
+  <em>Instructor dashboard, with AI quiz generation and analytics</em>
+</p>
+<p align="center">
+  <img src="docs/screenshots/login.png" width="600"><br>
+  <em>Login page</em>
+</p>
+<p align="center">
+  <img src="docs/screenshots/register.png" width="600"><br>
+  <em>Registration page with password strength check</em>
+</p>
+<p align="center">
+  <img src="docs/screenshots/about.png" width="600"><br>
+  <em>About page</em>
+</p>
 
 ## Features
 
