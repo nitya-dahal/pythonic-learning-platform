@@ -2,6 +2,31 @@
 
 A role-based web platform for learning Python fundamentals. Students work through lessons and quizzes, track their progress, and earn XP, streaks and badges. Instructors build question banks and use AI to generate quizzes. Admins manage users, moderate comments and review activity logs.
 
+## Screenshots
+
+**Home and syllabus**
+
+![Home page](docs/screenshots/home.png)
+![Syllabus](docs/screenshots/syllabus.png)
+
+**Student dashboard**
+
+![Student dashboard](docs/screenshots/student-dashboard.png)
+
+**Instructor dashboard**
+
+![Instructor dashboard](docs/screenshots/instructor-dashboard.png)
+
+**Login and registration**
+
+![Login](docs/screenshots/login.png)
+![Register](docs/screenshots/register.png)
+
+**About page and dark mode**
+
+![About](docs/screenshots/about.png)
+![Home in dark mode](docs/screenshots/home-dark.png)
+
 ## Features
 
 **Students**
