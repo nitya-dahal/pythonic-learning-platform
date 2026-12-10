@@ -1,6 +1,6 @@
 # Pythonic – Python Learning Web Application
 
-A role-based web platform for learning Python fundamentals. Students work through lessons and quizzes, track their progress, and earn XP, streaks and badges. Instructors build question banks and use AI to generate quizzes. Admins manage users, moderate comments and review activity logs.
+Pythonic is a role-based web platform for learning Python fundamentals. Students work through lessons and quizzes, track their progress, and earn XP, streaks and badges. Instructors build question banks and use AI to generate quizzes. Admins manage users, moderate comments and review activity logs.
 
 ## Screenshots
 
@@ -9,20 +9,16 @@ A role-based web platform for learning Python fundamentals. Students work throug
   <em>Home page</em>
 </p>
 <p align="center">
-  <img src="docs/screenshots/syllabus.png" width="600"><br>
-  <em>Syllabus, with lessons and quiz counts</em>
-</p>
-<p align="center">
-  <img src="docs/screenshots/student-dashboard.png" width="600"><br>
-  <em>Student dashboard, showing progress, XP, badges and the leaderboard</em>
-</p>
-<p align="center">
   <img src="docs/screenshots/home-dark.png" width="600"><br>
   <em>Dark mode</em>
 </p>
 <p align="center">
-  <img src="docs/screenshots/instructor-dashboard.png" width="600"><br>
-  <em>Instructor dashboard, with AI quiz generation and analytics</em>
+  <img src="docs/screenshots/syllabus.png" width="600"><br>
+  <em>Syllabus, with lessons and quiz counts</em>
+</p>
+<p align="center">
+  <img src="docs/screenshots/about.png" width="600"><br>
+  <em>About page</em>
 </p>
 <p align="center">
   <img src="docs/screenshots/login.png" width="600"><br>
@@ -33,8 +29,12 @@ A role-based web platform for learning Python fundamentals. Students work throug
   <em>Registration page with password strength check</em>
 </p>
 <p align="center">
-  <img src="docs/screenshots/about.png" width="600"><br>
-  <em>About page</em>
+  <img src="docs/screenshots/student-dashboard.png" width="600"><br>
+  <em>Student dashboard, showing progress, XP, badges and the leaderboard</em>
+</p>
+<p align="center">
+  <img src="docs/screenshots/instructor-dashboard.png" width="600"><br>
+  <em>Instructor dashboard, with AI quiz generation and analytics</em>
 </p>
 
 ## Features
@@ -107,7 +107,7 @@ Press **F5** in Visual Studio.
 | Admin | `admin` | `Admin@123` |
 | Instructor | `instructor` | `Teach@123` |
 
-Register a new account to test the Student role.
+Register a new account to test the Student role. Only Admin can add new Admin or Instructor accounts.
 
 ## Project structure
 
