@@ -26,7 +26,7 @@ Pythonic is a role-based web platform for learning Python fundamentals. Students
 </p>
 <p align="center">
   <img src="docs/screenshots/register.png" width="600"><br>
-  <em>Registration page with password strength check</em>
+  <em>Registration page (for students) with password strength check</em>
 </p>
 <p align="center">
   <img src="docs/screenshots/student-dashboard.png" width="600"><br>
@@ -35,6 +35,10 @@ Pythonic is a role-based web platform for learning Python fundamentals. Students
 <p align="center">
   <img src="docs/screenshots/instructor-dashboard.png" width="600"><br>
   <em>Instructor dashboard, with AI quiz generation and analytics</em>
+</p>
+<p align="center">
+  <img src="docs/screenshots/admin.png" width="600"><br>
+  <em>Admin dashboard, with new accounts and quizzes taken</em>
 </p>
 
 ## Features
